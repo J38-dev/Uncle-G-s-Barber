@@ -15,9 +15,7 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 10%;
-  background: #000;
-  position: sticky;
-  top: 0;
+  background: #000; /* or whatever your theme uses */
 }
 
 .logo {
@@ -180,4 +178,89 @@ footer {
 
 #contact .btn:hover {
   background: white;
+
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN FIX */
+/* ============================= */
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 80px 8%;
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* Header */
+  header {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 100px 20px;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  /* Services */
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item {
+    height: 280px;
+  }
+
+  /* About */
+  .about-text {
+    font-size: 16px;
+  }
+
+  /* Contact */
+  #contact {
+    padding: 80px 20px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 14px;
+  }
+
 }
